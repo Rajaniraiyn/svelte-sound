@@ -7,7 +7,7 @@
 Sound effects that follow Svelte's reactivity and component lifecycle.
 
 ```sh
-bun add svelte-sound
+npm install svelte-sound
 ```
 
 ## One button
@@ -52,10 +52,5 @@ For custom renderers, import `createSound` from `svelte-sound/renderer` and supp
 Requires **Svelte ^5.29.0**. Zero runtime dependencies beyond the Svelte peer. ESM only. Short effects, not streaming audio.
 
 [API](docs/api.md) · [Examples](examples/README.md) · [Migration](MIGRATION.md) · [Contributing](CONTRIBUTING.md)
-
-```sh
-bun install
-bun run dev
-```
 
 [MIT](LICENSE)
