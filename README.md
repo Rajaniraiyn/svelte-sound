@@ -1,5 +1,9 @@
 # svelte-sound
 
+[![CI](https://img.shields.io/github/actions/workflow/status/Rajaniraiyn/svelte-sound/ci.yml?branch=main&label=CI)](https://github.com/Rajaniraiyn/svelte-sound/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/svelte-sound)](https://www.npmjs.com/package/svelte-sound)
+[![License](https://img.shields.io/github/license/Rajaniraiyn/svelte-sound)](https://github.com/Rajaniraiyn/svelte-sound/blob/main/LICENSE)
+
 Sound effects that follow Svelte's reactivity and component lifecycle.
 
 ```sh
