@@ -35,6 +35,7 @@
     "dev:renderer": "bun run --filter example-renderer dev",
     "build:examples": "bun run --filter \"example-*\" build"
   },
+  "funding": "https://github.com/sponsors/Rajaniraiyn",
   "author": "Rajaniraiyn R <rajaniraiyn@gmail.com>",
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
